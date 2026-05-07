@@ -1,0 +1,8 @@
+# Railway deployment config for the Socket.io server
+# Deploy this repo on Railway and it will auto-detect this file.
+# Set these environment variables in the Railway project dashboard.
+
+[deploy]
+  startCommand = "node server.js"
+  healthcheckPath = "/"
+  healthcheckTimeout = 10

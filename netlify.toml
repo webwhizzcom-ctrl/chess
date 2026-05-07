@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# Environment variables (set these in Netlify UI → Site Settings → Environment Variables):
+# NEXT_PUBLIC_SOCKET_URL = https://your-socket-server.railway.app
